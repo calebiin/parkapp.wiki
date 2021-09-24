@@ -1,5 +1,20 @@
 ![Fair](https://www.pngkey.com/png/full/591-5916462_amusement-park-png-transparent-amusement-park-park-png.png)
 # Parkapp
+
+## Contenido
+* [Enlaces de interés](https://github.com/calebiin/parkapp/wiki/Home/_edit#enlaces-de-inter%C3%A9s)
+* [Descripción de la aplicación](https://github.com/calebiin/parkapp/wiki/Home/_edit#descripci%C3%B3n-de-la-aplicaci%C3%B3n)
+* [Necesidad](https://github.com/calebiin/parkapp/wiki/Home/_edit#necesidad)
+
+***
+
+
+## Enlaces de interés
+* [Home del repositorio](https://github.com/calebiin/parkapp)
+* [Tablero principal](https://github.com/calebiin/parkapp/projects/1)
+* [Listado de incidencias](https://github.com/calebiin/parkapp/issues)
+
+## Descripción de la aplicación
 Se trata de una aplicación web en donde los usuarios encargados puedan obtener ciertos datos sobre restaurantes, cafeterías, bares, karaokes u otras atracciones que cuente un hotel. Los datos que el usuario puede obtener son la disponibilidad de espacios en restaurantes, los menús, reservaciones, precios para poder proporcionar a los  clientes que se encuentren hospedados en el hotel. También con esta aplicación los encargados pueden sacar estadísticas de las atracciones que cuenta el hotel como ver cual restaurante vende más o qué lugar es más visitado frecuentemente. Y así tener un mayor control de las atracciones.
 Esta aplicación se podría utilizar en el sector turístico como en hoteles, campamentos, parques de atracciones,  trenes y hasta en plazas comerciales.
 
