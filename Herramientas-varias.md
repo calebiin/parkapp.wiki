@@ -1,4 +1,4 @@
-# Enlaces de interés
+# Herramientas varias
 
 Basicamente cosas que vamos a ir usando y agregando a nuestro proyecto que nos vengan útiles.
 
