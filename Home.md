@@ -2,6 +2,7 @@
 # Parkapp
 ## Contenido
 * [Enlaces de interés](https://github.com/calebiin/parkapp/wiki/Home/_edit#enlaces-de-inter%C3%A9s)
+* [Enlaces de interés](https://github.com/calebiin/parkapp/wiki/Home/_edit#plan-del-proyecto)
 * [Descripción de la aplicación](https://github.com/calebiin/parkapp/wiki/Home/_edit#descripci%C3%B3n-de-la-aplicaci%C3%B3n)
 * [Necesidad](https://github.com/calebiin/parkapp/wiki/Home/_edit#necesidad)
 
@@ -15,7 +16,7 @@
 * [Herramientas varias](https://github.com/calebiin/parkapp/wiki/Herramientas-varias)
 
 ## Plan del proyecto
-* [Gestión de Alcance]()
+* [Gestión de Alcance](https://github.com/calebiin/parkapp/wiki/gestion-de-alcance)
 * [Gestión de Tiempos]()
 * [Gestión de Costos]()
 * [Gestión de Riesgos]()
