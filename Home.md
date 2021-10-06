@@ -10,8 +10,9 @@
 
 
 ## Enlaces de interés
-* [Home del repositorio](https://github.com/calebiin/parkapp)
+* [Invitación a grupo de discord](https://discord.gg/Nu6ZxpMh)
 * [Tablero principal](https://github.com/calebiin/parkapp/projects/1)
+* [Home del repositorio](https://github.com/calebiin/parkapp)
 * [Listado de incidencias](https://github.com/calebiin/parkapp/issues)
 * [Herramientas varias](https://github.com/calebiin/parkapp/wiki/Herramientas-varias)
 
