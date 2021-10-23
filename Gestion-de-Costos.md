@@ -1,5 +1,4 @@
-_
- Linea Base de Costos:
+Linea Base de Costos:
 | Aquisiciones:                                                  | Presupuesto: |
 |----------------------------------------------------------------|--------------|
 | Commputadora de Escritorio. Laptop. Computadora de Escritorio. |    $0.00     |
