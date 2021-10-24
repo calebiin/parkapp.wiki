@@ -1,4 +1,3 @@
-# Gestion de Costos
 ## Linea Base de Costos:
 | Aquisiciones:                                                  | Presupuesto: |
 |----------------------------------------------------------------|--------------|
