@@ -19,8 +19,8 @@
 ## Plan del proyecto
 * [Gestión de Alcance](https://github.com/calebiin/parkapp/wiki/gestion-de-alcance)
 * [Gestión de Tiempos](https://github.com/calebiin/parkapp/wiki/Gestion-de-tiempos)
-* [Gestión de Costos]()
-* [Gestión de Riesgos]()
+* [Gestión de Costos](https://github.com/calebiin/parkapp/wiki/Gestion-de-Costos)
+* [Gestión de Riesgos](https://github.com/calebiin/parkapp/wiki/Gestion-de-Riesgos)
 * [Gestión de Recursos humanos]()
 * [Gestión de Comunicaciones]()
 * [Gestión de Adquisiciones]()
