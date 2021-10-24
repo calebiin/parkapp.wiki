@@ -1,9 +1,9 @@
 Linea Base de Costos:
 | Aquisiciones:                                                  | Presupuesto: |
 |----------------------------------------------------------------|--------------|
-| Commputadora de Escritorio. Laptop. Computadora de Escritorio. |    $0.00     |
-| Director del Proyecto                                          |    $0.00     |
-| Desarrolladores                                                |    $0.00     |
-| Testers                                                        |    $0.00     |
-| Luz                                                            |    $0.00     |
-| Agua                                                           |    $0.00     |
+| Commputadora de Escritorio. Laptop. Computadora de Escritorio. |    $15,000   |
+| Director del Proyecto                                          |    $12,000   |
+| Desarrolladores                                                |     $9,000   |
+| Testers                                                        |     $3,500   |
+| Luz                                                            |     $1,200   |
+| Agua                                                           |     $800.00  |
