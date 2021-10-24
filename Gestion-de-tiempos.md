@@ -1,4 +1,4 @@
-Plan de gestión del cronograma:
+## Plan de gestión del cronograma:
 |             ID            |                              TAREA                              | SEP |   |   |   | OCT |   |   |   | NOV |   |   |   | DIC |   |   |   |
 |:-------------------------:|:---------------------------------------------------------------:|:---:|:-:|:-:|:-:|:---:|:-:|:-:|:-:|:---:|:-:|:-:|:-:|:---:|:-:|:-:|:-:|
 | Administración(3 Semanas) |                                                                 |  1  | 2 | 3 | 4 |  1  | 2 | 3 | 4 |  1  | 2 | 3 | 4 |  1  | 2 | 3 | 4 |
@@ -28,7 +28,7 @@ Plan de gestión del cronograma:
 | 20                        | Integrar Web App                                                |     |   |   |   |     |   |   |   |     |   |   |   |     |   | X |   |
 | 21                        | Realizar pruebas de integración                                 |     |   |   |   |     |   |   |   |     |   |   |   |     |   |   | X |
 
-Línea basa del cronograma:
+## Línea basa del cronograma:
 | ID               |                              TAREA                              | LÍNEA BASE |           |
 |------------------|:---------------------------------------------------------------:|:----------:|:---------:|
 | Administración() |                                                                 |  FECHAINI. | FECHAFIN. |
