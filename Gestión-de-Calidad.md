@@ -1,0 +1,15 @@
+## Pla de Gestión de Calidad
+### Actividades de calidad a realizarse:
+|    <br>AL FIN DE LA ITERACION    |    <br>ACTIVIDADES A REALIZAR                                                       |    <br>SOBRE LOS PRODUCTOS                                                                                                                                                                                                                                                                              |
+|----------------------------------|-------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|             <br>IT01             |    <br>Documentación para el aseguramiento del   cumplimiento de los estándares.    |    <br>-plan de gestión del alcance.<br>   <br>-plan de administración de Requisitos.<br>   <br>-plan de gestión de cronograma.<br>   <br>-plan de gestión de riesgos.<br>   <br>-plan para la dirección del Proyecto.<br>   <br>-plan de gestión de calidad.<br>   <br>-plan de mejoras de proceso.    |
+|             <br>IT02             |                               <br>Pruebas del Software                              |    <br>-Arquitectura global.<br>   <br>-Subsistema.                                                                                                                                                                                                                                                     |
+|             <br>IT03             |                               <br>Pruebas Funcionales                               |    <br>-Testing total del funcionamiento del sistema.                                                                                                                                                                                                                                                   |
+
+### Responsables:
+|     RESPONSABLES          |     RESPONSABILIDAD                                                                                                           |   |
+|---------------------------|-------------------------------------------------------------------------------------------------------------------------------|---|
+|     Diseñador             |     Encargado de realizar la interfaz gráfica   cumpliendo los estándares establecidos.                                       |   |
+|     Desarrollador         |     Generar código fuente, evitando el máximo de   errores, el código espagueti y manejo de malas prácticas de desarrollo.    |   |
+|     Líder del Proyecto    |     Buena práctica sugerida por el PMBOK en la   dirección del proyecto.                                                      |   |
+|     Tester                |     Aplicar las pruebas rigurosas para asegurarse que   el proyecto tenga el menor número de errores posibles.                |   |
