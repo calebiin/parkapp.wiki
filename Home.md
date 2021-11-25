@@ -22,7 +22,7 @@
 * [Gestión de Costos](https://github.com/calebiin/parkapp/wiki/Gestion-de-Costos)
 * [Gestión de Riesgos](https://github.com/calebiin/parkapp/wiki/Gestion-de-Riesgos)
 * [Gestión de Recursos humanos](https://github.com/calebiin/parkapp/wiki/Gesti%C3%B3n-de-Recursos-Humanos)
-* [Gestión de Comunicaciones]()
+* [Gestión de Comunicaciones](https://github.com/calebiin/parkapp/wiki/Gesti%C3%B3n-de-Comunicaciones)
 * [Gestión de Adquisiciones]()
 * [Gestión de Calidad]()
 * [Gestión de Integración]()
