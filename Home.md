@@ -25,7 +25,7 @@
 * [Gestión de Comunicaciones](https://github.com/calebiin/parkapp/wiki/Gesti%C3%B3n-de-Comunicaciones)
 * [Gestión de Adquisiciones](https://github.com/calebiin/parkapp/wiki/Gesti%C3%B3n-de-Adquisiciones)
 * [Gestión de Calidad](https://github.com/calebiin/parkapp/wiki/Gesti%C3%B3n-de-Calidad)
-* [Gestión de Integración]()
+* [Gestión de Integración](https://github.com/calebiin/parkapp/wiki/Gesti%C3%B3n-de-Integraci%C3%B3n)
 
 ## Descripción de la aplicación
 Se trata de una aplicación web en donde los usuarios encargados puedan obtener ciertos datos sobre restaurantes, cafeterías, bares, karaokes u otras atracciones que cuente un hotel. Los datos que el usuario puede obtener son la disponibilidad de espacios en restaurantes, los menús, reservaciones, precios para poder proporcionar a los  clientes que se encuentren hospedados en el hotel. También con esta aplicación los encargados pueden sacar estadísticas de las atracciones que cuenta el hotel como ver cual restaurante vende más o qué lugar es más visitado frecuentemente. Y así tener un mayor control de las atracciones.
