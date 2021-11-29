@@ -54,7 +54,7 @@
 |     Cierre        	|     Probar el sistema,   ver que se aplicó todo los estándares, verificar que funciona correctamente,   rehacer el más rápido posible los errores que se obtuvieron en las pruebas,   revisar con el tutor.                    	|
 * **Plan de Implementación:** 
 
-![Plan de implementacion](https://cdn.discordapp.com/attachments/853006878018764830/913579458106114139/unknown.png)
+![Plan de implementacion](https://media.discordapp.net/attachments/853006878018764830/914672555783249980/unknown.png?width=825&height=473)
 
 * **Hitos:** 
 
@@ -104,7 +104,7 @@
 |     Gestión de comunicaciones    |     Siguiendo   la matriz de comunicaciones.                                                                     |
 * **Criterios de Terminación:**
  
-![Criterios](https://media.discordapp.net/attachments/853006878018764830/913586070455726100/unknown.png)
+![Criterios](https://cdn.discordapp.com/attachments/853006878018764830/914672864261718026/unknown.png)
 
 * **Riesgos:**
 
@@ -126,5 +126,5 @@
 
  * **Diagrama de Clases:**
  
-![Clases](https://cdn.discordapp.com/attachments/853006878018764830/913587390227050516/unknown.png)
+![Clases](https://media.discordapp.net/attachments/853006878018764830/914673014862381126/unknown.png?width=742&height=473)
 
